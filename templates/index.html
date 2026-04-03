@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — AKASH</title>
+  <link rel="stylesheet" href="/static/css/portstyle.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#home" class="nav__logo">Akash</a>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+   <button class="nav__cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <span class="hero__badge">Available for Work ✦</span>
+      <h1 class="hero__title">
+        Frontend
+        &
+        Backend<br/><span class="hero__title--accent">Developer.</span>
+      </h1>
+      <p class="hero__sub">
+        <!-- ✏️ Your tagline -->
+        Turning ideas into full-stack web applications.<br/>Code. Build. Scale.
+      </p>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">0</span>   <!-- ✏️ -->
+          <span class="stat__label">Years Exp.</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">1</span>  <!-- ✏️ -->
+          <span class="stat__label">Projects</span>
+        </div>
+      </div>
+      <div class="hero__ctas">
+        <a href="#projects" class="btn btn--primary">View Work</a>
+       <a href="/static/Akash_CV_resume.pdf" class="btn btn--ghost" download>Download CV</a>
+      </div>
+    </div>
+    <div class="hero__image-wrap">
+      <div class="hero__image-frame">
+        <img src="/static/AKASH_2.jpeg" alt="Profile Photo" class="hero__photo" id="profilePhoto"/>
+        <!-- ✏️ Replace profile.jpg with your photo -->
+      </div>
+      <div class="hero__deco deco--circle"></div>
+      <div class="hero__deco deco--dots"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">// About Me</div>
+      <div class="about__grid">
+        <div class="about__text">
+          <h2 class="section-title">Highly skilled at progressive<br/>enhancement &amp; design systems.</h2>
+          <!-- ✏️ Your bio paragraphs -->
+          <p>I am a BCA graduate with a strong foundation in programming, web development, and problem-solving.
+             I specialize in building efficient and scalable applications using technologies like Python, Java, HTML, CSS, JavaScript, and MySQL.
+             I have a solid understanding of data structures, analysis and design of algorithms, and core concepts of artificial intelligence.
+              With strong analytical thinking and problem-solving techniques, I enjoy tackling complex challenges and continuously improving my technical skills to develop impactful software solutions.</p>
+        
+          <div class="about__chips">
+            <!-- ✏️ Add or remove tags -->
+            <span class="chip">Python</span>
+            <span class="chip">AI</span>
+            <span class="chip">Java(oops)</span>
+            <span class="chip">DSA</span>
+            <span class="chip">html/css</span>
+            <span class="chip">javascript</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">C(problem solving technique)</span>
+          
+
+          </div>
+        </div>
+        <div class="about__highlights">
+          <div class="highlight-card">
+            <div class="highlight-card__icon">🎯</div>
+            <h3>Problem Solver</h3>
+            <p>I break down complex requirements into cleaner and user accessible.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-card__icon">🎨</div>
+            <h3><Design-Mindset>UI creative</Design-Mindset></h3>
+            <p>Pixel-perfect execution with unique and attractive UI.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-card__icon">🚀</div>
+            <h3>Performance First</h3>
+            <p>Optimised, accessible, and fast adaptable to the any technologies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">#Tech Stack</div>
+      <h2 class="section-title">What I Work With</h2>
+      <div class="skills__grid">
+        <!-- ✏️ Edit skill name and percent -->
+        <div class="skill-bar" data-skill="HTML / CSS" data-pct="95"></div>
+        <div class="skill-bar" data-skill="JavaScript" data-pct="95"></div>
+        <div class="skill-bar" data-skill="Python" data-pct="99"></div>
+        <div class="skill-bar" data-skill="MySQL" data-pct="89"></div>
+        <div class="skill-bar" data-skill="Java(oops)" data-pct="49"></div>
+        <div class="skill-bar" data-skill="DSA" data-pct="70"></div>
+        <div class="skill-bar" data-skill="AI" data-pct="79"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-label"># Work</div>
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="projects__grid">
+
+        <!-- ✏️ PROJECT CARD — duplicate this block for more projects -->
+        <div class="project-card">
+          <div class="project-card__img" style="background:#7B5CF0;">
+            <span class="project-card__emoji">🛒</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>AI</span> <span>Python</span><span>html/css</span><span>Javascript</span><span>phpAdmin</span>
+            </div>
+            <h3>Bidauc.in </h3>  <!-- ✏️ -->
+            <p>A fullstack auction website. where user's can bid on product so user can sell/buy the product on top notch and satisfied price .Bidauc will work on real-time biding. </p> <!-- ✏️ -->
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>  <!-- ✏️ -->
+            </div>
+          </div>
+        </div>
+
+     </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">#Get In Touch</div>
+      <h2 class="section-title">Let's Build Something<br/><span class="accent">Together.</span></h2>
+      <p class="contact__sub">Open to freelance, full-time roles, and collaborations. Drop me a line.</p>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name*</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required/>
+            <span class="form-error" id="nameErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required/>
+            <span class="form-error" id="emailErr"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required/>
+          <span class="form-error" id="subjectErr"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          <span class="form-error" id="msgErr"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+          Send Message <span class="btn__arrow">→</span>
+        </button>
+        <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you within ASAP.</div>
+      </form>
+
+      <!-- ✏️ Your social links -->
+      <div class="contact__socials">
+        <a href="mailto:akash.connect60@email.com" class="social-link">✉ Email</a>
+        <a href="https://github.com/Acash16" class="social-link" target="_blank">⌥ GitHub</a>
+        <a href="https://linkedin.com/in/akash9291" class="social-link" target="_blank">in LinkedIn</a>
+       <a href="tel:+917888480449" class="social-link"> Phone </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">Hope you liked my Portfolio:)</span>  <!-- ✏️ -->
+        <span class="footer__copy">© <span id="year"></span> — AKASH</span>
+        <a href="#home" class="footer__top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/Main.js"></script>
+</body>
+</html>
