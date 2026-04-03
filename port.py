@@ -1,21 +1,4 @@
-"""
-================================================================
-PORTFOLIO — port.py  (optional Python backend)
-================================================================
-USE THIS if you don't want to use Formspree / EmailJS.
-
-SETUP:
-  1. pip install flask flask-cors
-  2. Fill in your Gmail credentials below (use an App Password, not your real password)
-     https://myaccount.google.com/apppasswords
-  3. Run:  python server.py
-  4. In main.js change FORM_ENDPOINT to:  http://localhost:5000/send
-     (or your server's URL when deployed)
-
-DEPLOY:  Works on Render, Railway, Heroku (free tiers available).
-================================================================
-"""
-
+#Backend of portoflio#
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
@@ -25,14 +8,14 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)
 
-# ✏️ EDIT THESE
+# Detalis 
 SMTP_HOST      = "smtp.gmail.com"
 SMTP_PORT      = 587
 SENDER_EMAIL   = "akash.connect60@gmail.com"
 SENDER_PASS    = "your_app_password_here"
 RECEIVER_EMAIL = "akash.connect60@gmail.com"
 
-# ── THIS IS THE MISSING PART ────────────────────
+# ── index & python linking ────────────────────
 @app.route('/')
 def index():
     return render_template('index.html')
